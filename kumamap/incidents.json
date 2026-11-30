@@ -1,5 +1,33 @@
 [
   {
+    "id": "MIYAGI-6cded01ac6fbbfd2",
+    "date": "2026-11-28",
+    "prefecture": "宮城県",
+    "municipality": "仙台市泉区",
+    "locationText": "仙台市泉区 実沢字新松山",
+    "category": "目撃",
+    "description": "時刻：16:22 / 頭数：複数頭 / 宮城県一覧番号：1469",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.3157087,
+    "longitude": 140.8055182
+  },
+  {
+    "id": "MIYAGI-eac4f724aa6c86fa",
+    "date": "2026-11-27",
+    "prefecture": "宮城県",
+    "municipality": "仙台市青葉区",
+    "locationText": "仙台市青葉区 上愛子字十三枚田",
+    "category": "目撃",
+    "description": "時刻：01:40 / 頭数：１頭 / 宮城県一覧番号：1468",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.27805865,
+    "longitude": 140.7090431
+  },
+  {
     "id": "MIYAGI-f61f288b9e86fab8",
     "date": "2026-11-26",
     "prefecture": "宮城県",
