@@ -1,5 +1,61 @@
 [
   {
+    "id": "MIYAGI-90914d205b64bb67",
+    "date": "2026-12-01",
+    "prefecture": "宮城県",
+    "municipality": "大崎市",
+    "locationText": "大崎市 田尻",
+    "category": "目撃",
+    "description": "時刻：10:45 / 頭数：１頭 / 宮城県一覧番号：1476",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.609225,
+    "longitude": 141.011174
+  },
+  {
+    "id": "MIYAGI-d63fa522a8154bf3",
+    "date": "2026-11-30",
+    "prefecture": "宮城県",
+    "municipality": "大郷町",
+    "locationText": "大郷町 中村字姥ケ沢",
+    "category": "目撃",
+    "description": "時刻：21:00 / 頭数：１頭 / 宮城県一覧番号：1474",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.413265,
+    "longitude": 141.01053
+  },
+  {
+    "id": "MIYAGI-390cb576ca14aec1",
+    "date": "2026-11-30",
+    "prefecture": "宮城県",
+    "municipality": "仙台市青葉区",
+    "locationText": "仙台市青葉区 芋沢字青野木305",
+    "category": "目撃",
+    "description": "時刻：16:30 / 頭数：１頭 / 宮城県一覧番号：1475",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.2873784,
+    "longitude": 140.7105932
+  },
+  {
+    "id": "MIYAGI-241babc65c586725",
+    "date": "2026-11-29",
+    "prefecture": "宮城県",
+    "municipality": "仙台市太白区",
+    "locationText": "仙台市太白区 秋保町長袋字清水久保地内",
+    "category": "痕跡",
+    "description": "時刻：13:30 / 頭数：１頭 / 宮城県一覧番号：1473",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.26303212,
+    "longitude": 140.6595022
+  },
+  {
     "id": "MIYAGI-6cded01ac6fbbfd2",
     "date": "2026-11-28",
     "prefecture": "宮城県",
@@ -14,6 +70,20 @@
     "longitude": 140.8055182
   },
   {
+    "id": "MIYAGI-ec030291a6555c3e",
+    "date": "2026-11-27",
+    "prefecture": "宮城県",
+    "municipality": "仙台市青葉区",
+    "locationText": "仙台市青葉区 上愛子字上十三枚田10",
+    "category": "目撃",
+    "description": "時刻：01:40 / 頭数：１頭 / 宮城県一覧番号：1472",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.27805865,
+    "longitude": 140.7090431
+  },
+  {
     "id": "MIYAGI-eac4f724aa6c86fa",
     "date": "2026-11-27",
     "prefecture": "宮城県",
@@ -26,6 +96,34 @@
     "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
     "latitude": 38.27805865,
     "longitude": 140.7090431
+  },
+  {
+    "id": "MIYAGI-8acecd4a236a043d",
+    "date": "2026-11-27",
+    "prefecture": "宮城県",
+    "municipality": "栗原市",
+    "locationText": "栗原市 築館字太田熊狩 地内",
+    "category": "目撃",
+    "description": "時刻：21:50 / 頭数：複数頭 / 宮城県一覧番号：1470",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.688662,
+    "longitude": 141.059359
+  },
+  {
+    "id": "MIYAGI-7d3c1d6a30e7e02b",
+    "date": "2026-11-27",
+    "prefecture": "宮城県",
+    "municipality": "栗原市",
+    "locationText": "栗原市 築館字下宮野岡田 地内",
+    "category": "目撃",
+    "description": "時刻：21:00 / 頭数：１頭 / 宮城県一覧番号：1471",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.755444,
+    "longitude": 141.009374
   },
   {
     "id": "MIYAGI-f61f288b9e86fab8",

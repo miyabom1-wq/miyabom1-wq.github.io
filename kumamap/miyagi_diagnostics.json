@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:15:27Z",
+  "updatedAt": "2026-12-03T07:07:54Z",
   "sendaiStatus": "前回データ保持",
   "sendaiPreservedCount": 312,
   "sendaiErrors": [
@@ -10,10 +10,10 @@
   "miyagiStatus": "取得成功",
   "miyagiMapId": "12_b92SRipXWwvkUfNCsDdEUWhEOmzUc",
   "miyagiKmlUrl": "https://www.google.com/maps/d/kml?mid=12_b92SRipXWwvkUfNCsDdEUWhEOmzUc&forcekml=1",
-  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261130.xlsx",
+  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261203.xlsx",
   "miyagiErrors": [],
   "xlsxDiagnostics": {
-    "xlsxByteCount": 195553,
+    "xlsxByteCount": 196398,
     "sheetCount": 3,
     "selectedSheetName": "公表用シート（報告順）",
     "selectedHeaderRowIndex": 3,
@@ -29,7 +29,7 @@
       "痕跡コンセキ",
       "市街地判定"
     ],
-    "miyagiRowCount": 1460,
+    "miyagiRowCount": 1474,
     "miyagiSampleRows": [
       {
         "serial": "1",
@@ -235,11 +235,11 @@
     "candidateSheets": [
       {
         "sheetName": "公表用シート（報告順）",
-        "miyagiRowCount": 1460
+        "miyagiRowCount": 1474
       },
       {
         "sheetName": "公表用シート（目撃順）",
-        "miyagiRowCount": 1460
+        "miyagiRowCount": 1474
       }
     ]
   },
@@ -433,9 +433,9 @@
     ]
   },
   "joinDiagnostics": {
-    "xlsxMiyagiCount": 1460,
-    "matchedPointCount": 1422,
-    "unmatchedPointCount": 38,
+    "xlsxMiyagiCount": 1474,
+    "matchedPointCount": 1429,
+    "unmatchedPointCount": 45,
     "dateMismatchCount": 61,
     "unmatchedSamples": [
       {
@@ -740,14 +740,14 @@
       }
     ]
   },
-  "miyagiExcelCount": 1460,
+  "miyagiExcelCount": 1474,
   "miyagiMunicipalityCount": 34,
-  "miyagiMatchedPointCount": 1422,
-  "miyagiJoinedCount": 1422,
-  "miyagiAddedCount": 1153,
+  "miyagiMatchedPointCount": 1429,
+  "miyagiJoinedCount": 1429,
+  "miyagiAddedCount": 1160,
   "sendaiDuplicateCount": 269,
-  "finalCount": 1465,
+  "finalCount": 1472,
   "municipalityCount": 34,
-  "sendaiAreaCount": 397,
-  "otherAreaCount": 1068
+  "sendaiAreaCount": 400,
+  "otherAreaCount": 1072
 }
