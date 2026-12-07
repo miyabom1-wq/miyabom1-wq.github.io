@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:26:46Z",
+  "updatedAt": "2026-12-07T08:00:09Z",
   "sendaiStatus": "前回データ保持",
   "sendaiPreservedCount": 312,
   "sendaiErrors": [
@@ -10,10 +10,10 @@
   "miyagiStatus": "取得成功",
   "miyagiMapId": "12_b92SRipXWwvkUfNCsDdEUWhEOmzUc",
   "miyagiKmlUrl": "https://www.google.com/maps/d/kml?mid=12_b92SRipXWwvkUfNCsDdEUWhEOmzUc&forcekml=1",
-  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261204.xlsx",
+  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261207.xlsx",
   "miyagiErrors": [],
   "xlsxDiagnostics": {
-    "xlsxByteCount": 196684,
+    "xlsxByteCount": 197013,
     "sheetCount": 3,
     "selectedSheetName": "公表用シート（報告順）",
     "selectedHeaderRowIndex": 3,
@@ -29,7 +29,7 @@
       "痕跡コンセキ",
       "市街地判定"
     ],
-    "miyagiRowCount": 1476,
+    "miyagiRowCount": 1478,
     "miyagiSampleRows": [
       {
         "serial": "1",
@@ -235,19 +235,19 @@
     "candidateSheets": [
       {
         "sheetName": "公表用シート（報告順）",
-        "miyagiRowCount": 1476
+        "miyagiRowCount": 1478
       },
       {
         "sheetName": "公表用シート（目撃順）",
-        "miyagiRowCount": 1476
+        "miyagiRowCount": 1478
       }
     ]
   },
   "kmlDiagnostics": {
-    "placemarkCount": 1430,
-    "pointPlacemarkCount": 1430,
-    "serialPointCount": 1430,
-    "uniqueSerialCount": 1430,
+    "placemarkCount": 1441,
+    "pointPlacemarkCount": 1441,
+    "serialPointCount": 1441,
+    "uniqueSerialCount": 1441,
     "duplicateSerialCount": 0,
     "pointSamples": [
       {
@@ -433,9 +433,9 @@
     ]
   },
   "joinDiagnostics": {
-    "xlsxMiyagiCount": 1476,
-    "matchedPointCount": 1429,
-    "unmatchedPointCount": 47,
+    "xlsxMiyagiCount": 1478,
+    "matchedPointCount": 1440,
+    "unmatchedPointCount": 38,
     "dateMismatchCount": 61,
     "unmatchedSamples": [
       {
@@ -740,14 +740,14 @@
       }
     ]
   },
-  "miyagiExcelCount": 1476,
+  "miyagiExcelCount": 1478,
   "miyagiMunicipalityCount": 34,
-  "miyagiMatchedPointCount": 1429,
-  "miyagiJoinedCount": 1429,
-  "miyagiAddedCount": 1160,
+  "miyagiMatchedPointCount": 1440,
+  "miyagiJoinedCount": 1440,
+  "miyagiAddedCount": 1171,
   "sendaiDuplicateCount": 269,
-  "finalCount": 1472,
+  "finalCount": 1483,
   "municipalityCount": 34,
-  "sendaiAreaCount": 400,
-  "otherAreaCount": 1072
+  "sendaiAreaCount": 404,
+  "otherAreaCount": 1079
 }
