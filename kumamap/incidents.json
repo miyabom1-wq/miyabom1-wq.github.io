@@ -14,6 +14,20 @@
     "longitude": 140.8914
   },
   {
+    "id": "MIYAGI-5a4bfeb0ef63a688",
+    "date": "2026-12-04",
+    "prefecture": "宮城県",
+    "municipality": "仙台市泉区",
+    "locationText": "仙台市泉区 寺岡2丁目",
+    "category": "目撃",
+    "description": "時刻：16:00 / 頭数：１頭 / 宮城県一覧番号：1488",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.337,
+    "longitude": 140.8326
+  },
+  {
     "id": "MIYAGI-2c8355459efc90e5",
     "date": "2026-12-03",
     "prefecture": "宮城県",
@@ -840,6 +854,20 @@
     "longitude": 140.947491
   },
   {
+    "id": "MIYAGI-43ca2e5f80cd652a",
+    "date": "2026-11-05",
+    "prefecture": "宮城県",
+    "municipality": "加美町",
+    "locationText": "加美町 米泉",
+    "category": "目撃",
+    "description": "時刻：16:05 / 頭数：１頭 / 宮城県一覧番号：1491",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.5896507,
+    "longitude": 140.8317517
+  },
+  {
     "id": "SENDAI-c8c2d382a025a678",
     "date": "2026-11-04",
     "prefecture": "宮城県",
@@ -1062,6 +1090,20 @@
     "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
     "latitude": 38.360503,
     "longitude": 140.904143
+  },
+  {
+    "id": "MIYAGI-42b358cc6dd954ab",
+    "date": "2026-10-29",
+    "prefecture": "宮城県",
+    "municipality": "加美町",
+    "locationText": "加美町 宮崎字町",
+    "category": "目撃",
+    "description": "時刻：15:00 / 頭数：１頭 / 宮城県一覧番号：1490",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.6113968,
+    "longitude": 140.75748
   },
   {
     "id": "MIYAGI-88c759408b5d79d3",
@@ -4604,6 +4646,20 @@
     "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
     "latitude": 38.411206,
     "longitude": 140.988214
+  },
+  {
+    "id": "MIYAGI-01836df8372b489f",
+    "date": "2026-08-27",
+    "prefecture": "宮城県",
+    "municipality": "加美町",
+    "locationText": "加美町字鹿原堰端20番地",
+    "category": "目撃",
+    "description": "時刻：09:20 / 頭数：１頭 / 宮城県一覧番号：1489",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.5646927,
+    "longitude": 140.7291109
   },
   {
     "id": "SENDAI-6cd29fbee5c35c1d",
