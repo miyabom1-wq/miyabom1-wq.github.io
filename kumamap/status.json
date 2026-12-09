@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:44:42Z",
+  "updatedAt": "2026-12-09T20:49:22Z",
   "count": 1487,
   "coverage": "宮城県全域",
   "sourceName": "宮城県・仙台市",
@@ -9,7 +9,7 @@
   "sendaiCitySourceCount": 312,
   "sendaiStatus": "前回データ保持",
   "sendaiPreservedCount": 312,
-  "miyagiExcelCount": 1482,
+  "miyagiExcelCount": 1484,
   "miyagiMatchedPointCount": 1444,
   "miyagiAddedCount": 1175,
   "sendaiDuplicateCount": 269,
@@ -19,5 +19,5 @@
   "sourcePageUrl": "https://www.city.sendai.jp/joho-kikaku/shise/security/kokai/opendeta_r08kumashutubotu.html",
   "miyagiSourcePageUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
   "miyagiKmlUrl": "https://www.google.com/maps/d/kml?mid=12_b92SRipXWwvkUfNCsDdEUWhEOmzUc&forcekml=1",
-  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261208.xlsx"
+  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261209.xlsx"
 }
