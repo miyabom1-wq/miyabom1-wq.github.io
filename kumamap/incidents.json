@@ -1,5 +1,47 @@
 [
   {
+    "id": "MIYAGI-84c204e969012c2e",
+    "date": "2026-12-11",
+    "prefecture": "宮城県",
+    "municipality": "石巻市",
+    "locationText": "石巻市 北上町十三浜",
+    "category": "目撃",
+    "description": "時刻：15:40 / 頭数：１頭 / 宮城県一覧番号：1499",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.564878,
+    "longitude": 141.428075
+  },
+  {
+    "id": "MIYAGI-7ca7f3d53554febb",
+    "date": "2026-12-10",
+    "prefecture": "宮城県",
+    "municipality": "大和町",
+    "locationText": "大和町 しあわせの杜",
+    "category": "目撃",
+    "description": "時刻：19:30 / 頭数：１頭 / 宮城県一覧番号：1497",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.391259,
+    "longitude": 140.869138
+  },
+  {
+    "id": "MIYAGI-1148b6a7b31378bb",
+    "date": "2026-12-10",
+    "prefecture": "宮城県",
+    "municipality": "気仙沼市",
+    "locationText": "気仙沼市 東新城",
+    "category": "目撃",
+    "description": "時刻：15:55 / 頭数：１頭 / 宮城県一覧番号：1498",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.909913,
+    "longitude": 141.549681
+  },
+  {
     "id": "MIYAGI-cab9d61c4bb9e772",
     "date": "2026-12-08",
     "prefecture": "宮城県",
