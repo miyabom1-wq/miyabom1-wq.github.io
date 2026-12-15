@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-a8e198f5b6d101d2",
+    "date": "2026-12-15",
+    "prefecture": "宮城県",
+    "municipality": "大和町",
+    "locationText": "大和町 宮床字兎野二番",
+    "category": "目撃",
+    "description": "時刻：08:09 / 頭数：複数頭 / 宮城県一覧番号：1500",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.409406,
+    "longitude": 140.859146
+  },
+  {
     "id": "MIYAGI-84c204e969012c2e",
     "date": "2026-12-11",
     "prefecture": "宮城県",
@@ -12,20 +26,6 @@
     "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
     "latitude": 38.564878,
     "longitude": 141.428075
-  },
-  {
-    "id": "MIYAGI-7ca7f3d53554febb",
-    "date": "2026-12-10",
-    "prefecture": "宮城県",
-    "municipality": "大和町",
-    "locationText": "大和町 しあわせの杜",
-    "category": "目撃",
-    "description": "時刻：19:30 / 頭数：１頭 / 宮城県一覧番号：1497",
-    "riskLevel": "中",
-    "sourceName": "宮城県",
-    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
-    "latitude": 38.391259,
-    "longitude": 140.869138
   },
   {
     "id": "MIYAGI-1148b6a7b31378bb",
