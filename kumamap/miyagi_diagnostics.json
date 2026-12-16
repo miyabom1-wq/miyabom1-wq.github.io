@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:01:21Z",
+  "updatedAt": "2026-12-16T05:54:36Z",
   "sendaiStatus": "前回データ保持",
   "sendaiPreservedCount": 312,
   "sendaiErrors": [
@@ -244,10 +244,10 @@
     ]
   },
   "kmlDiagnostics": {
-    "placemarkCount": 1453,
-    "pointPlacemarkCount": 1453,
-    "serialPointCount": 1453,
-    "uniqueSerialCount": 1453,
+    "placemarkCount": 1455,
+    "pointPlacemarkCount": 1455,
+    "serialPointCount": 1455,
+    "uniqueSerialCount": 1455,
     "duplicateSerialCount": 0,
     "pointSamples": [
       {
