@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-ae0ac9a11689257f",
+    "date": "2026-12-15",
+    "prefecture": "宮城県",
+    "municipality": "石巻市",
+    "locationText": "石巻市 小船越字山畑",
+    "category": "目撃",
+    "description": "時刻：10:00 / 頭数：１頭 / 宮城県一覧番号：1502",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.501359,
+    "longitude": 141.295466
+  },
+  {
     "id": "MIYAGI-a8e198f5b6d101d2",
     "date": "2026-12-15",
     "prefecture": "宮城県",
@@ -12,6 +26,20 @@
     "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
     "latitude": 38.409406,
     "longitude": 140.859146
+  },
+  {
+    "id": "MIYAGI-55bf79ea56c4a35f",
+    "date": "2026-12-15",
+    "prefecture": "宮城県",
+    "municipality": "大和町",
+    "locationText": "大和町 宮床字四辻",
+    "category": "目撃",
+    "description": "時刻：10:25 / 頭数：複数頭 / 宮城県一覧番号：1501",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.404045,
+    "longitude": 140.853741
   },
   {
     "id": "MIYAGI-84c204e969012c2e",
