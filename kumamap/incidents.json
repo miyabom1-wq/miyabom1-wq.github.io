@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-7c863dacfe925fee",
+    "date": "2026-12-16",
+    "prefecture": "宮城県",
+    "municipality": "仙台市太白区",
+    "locationText": "仙台市太白区 太白２丁目",
+    "category": "目撃",
+    "description": "時刻：16:50 / 頭数：１頭 / 宮城県一覧番号：1503",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.23791869,
+    "longitude": 140.8179088
+  },
+  {
     "id": "MIYAGI-ae0ac9a11689257f",
     "date": "2026-12-15",
     "prefecture": "宮城県",
