@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-3fb02ab1afb9479e",
+    "date": "2026-12-17",
+    "prefecture": "宮城県",
+    "municipality": "富谷市",
+    "locationText": "富谷市 富谷南裏付近",
+    "category": "目撃",
+    "description": "時刻：15:30 / 頭数：１頭 / 宮城県一覧番号：1504",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.396551,
+    "longitude": 140.888275
+  },
+  {
     "id": "MIYAGI-7c863dacfe925fee",
     "date": "2026-12-16",
     "prefecture": "宮城県",
