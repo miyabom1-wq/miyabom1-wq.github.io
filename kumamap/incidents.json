@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-8e90d613044a1daf",
+    "date": "2026-12-21",
+    "prefecture": "宮城県",
+    "municipality": "気仙沼市",
+    "locationText": "気仙沼市 滝の入",
+    "category": "目撃",
+    "description": "時刻：11:50 / 頭数：１頭 / 宮城県一覧番号：1505",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.914818,
+    "longitude": 141.562437
+  },
+  {
     "id": "MIYAGI-3fb02ab1afb9479e",
     "date": "2026-12-17",
     "prefecture": "宮城県",
