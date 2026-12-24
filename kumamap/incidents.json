@@ -1,5 +1,19 @@
 [
   {
+    "id": "MIYAGI-e74dd2471fa489a9",
+    "date": "2026-12-22",
+    "prefecture": "宮城県",
+    "municipality": "石巻市",
+    "locationText": "石巻市 北上町十三浜",
+    "category": "目撃",
+    "description": "時刻：11:20 / 頭数：１頭 / 宮城県一覧番号：1506",
+    "riskLevel": "中",
+    "sourceName": "宮城県",
+    "sourceUrl": "https://www.pref.miyagi.jp/soshiki/sizenhogo/r8kumamokugeki.html",
+    "latitude": 38.565771,
+    "longitude": 141.427077
+  },
+  {
     "id": "MIYAGI-8e90d613044a1daf",
     "date": "2026-12-21",
     "prefecture": "宮城県",

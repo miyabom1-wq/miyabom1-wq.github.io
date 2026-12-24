@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:58:17Z",
+  "updatedAt": "2026-12-24T13:46:04Z",
   "sendaiStatus": "前回データ保持",
   "sendaiPreservedCount": 312,
   "sendaiErrors": [
@@ -10,10 +10,10 @@
   "miyagiStatus": "取得成功",
   "miyagiMapId": "12_b92SRipXWwvkUfNCsDdEUWhEOmzUc",
   "miyagiKmlUrl": "https://www.google.com/maps/d/kml?mid=12_b92SRipXWwvkUfNCsDdEUWhEOmzUc&forcekml=1",
-  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261223.xlsx",
+  "miyagiExcelUrl": "https://www.pref.miyagi.jp/documents/64667/koukaiyou_20261224.xlsx",
   "miyagiErrors": [],
   "xlsxDiagnostics": {
-    "xlsxByteCount": 198735,
+    "xlsxByteCount": 200393,
     "sheetCount": 3,
     "selectedSheetName": "公表用シート（報告順）",
     "selectedHeaderRowIndex": 3,
@@ -29,7 +29,7 @@
       "痕跡コンセキ",
       "市街地判定"
     ],
-    "miyagiRowCount": 1495,
+    "miyagiRowCount": 1496,
     "miyagiSampleRows": [
       {
         "serial": "1",
@@ -235,11 +235,11 @@
     "candidateSheets": [
       {
         "sheetName": "公表用シート（報告順）",
-        "miyagiRowCount": 1495
+        "miyagiRowCount": 1496
       },
       {
         "sheetName": "公表用シート（目撃順）",
-        "miyagiRowCount": 1495
+        "miyagiRowCount": 1496
       }
     ]
   },
@@ -433,8 +433,8 @@
     ]
   },
   "joinDiagnostics": {
-    "xlsxMiyagiCount": 1495,
-    "matchedPointCount": 1457,
+    "xlsxMiyagiCount": 1496,
+    "matchedPointCount": 1458,
     "unmatchedPointCount": 38,
     "dateMismatchCount": 61,
     "unmatchedSamples": [
@@ -740,14 +740,14 @@
       }
     ]
   },
-  "miyagiExcelCount": 1495,
+  "miyagiExcelCount": 1496,
   "miyagiMunicipalityCount": 34,
-  "miyagiMatchedPointCount": 1457,
-  "miyagiJoinedCount": 1457,
-  "miyagiAddedCount": 1188,
+  "miyagiMatchedPointCount": 1458,
+  "miyagiJoinedCount": 1458,
+  "miyagiAddedCount": 1189,
   "sendaiDuplicateCount": 269,
-  "finalCount": 1500,
+  "finalCount": 1501,
   "municipalityCount": 34,
   "sendaiAreaCount": 409,
-  "otherAreaCount": 1091
+  "otherAreaCount": 1092
 }
